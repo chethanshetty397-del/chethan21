@@ -1,0 +1,8 @@
+{
+  "name": "MOVIE-TUBE ",
+  "description": "A high-end shoppable video platform that uses AI vision to identify products in real-time video frames.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
